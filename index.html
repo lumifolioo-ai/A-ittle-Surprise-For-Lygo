@@ -1,0 +1,364 @@
+<!DOCTYPE html>    <html lang="en">    
+<head>    <meta charset="UTF-8">    
+<meta name="viewport" content="width=device-width, initial-scale=1.0">    <title>Surprise for Lygo 💕</title>    <link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">    <style>    
+    
+*{    
+margin:0;    
+padding:0;    
+box-sizing:border-box;    
+}    
+    
+    
+body{    
+    
+height:100vh;    
+overflow:hidden;    
+    
+display:flex;    
+justify-content:center;    
+align-items:center;    
+    
+font-family:'Nunito',sans-serif;    
+    
+background:#fff8f3;    
+    
+}    
+    
+    
+.container{    
+    
+width:90%;    
+max-width:520px;    
+    
+text-align:center;    
+    
+}    
+    
+    
+    
+.scene{    
+    
+display:none;    
+    
+animation:fade 1s ease;    
+    
+}    
+    
+    
+    
+.active{    
+    
+display:block;    
+    
+}    
+    
+    
+    
+@keyframes fade{    
+    
+from{    
+    
+opacity:0;    
+transform:translateY(25px);    
+    
+}    
+    
+to{    
+    
+opacity:1;    
+transform:translateY(0);    
+    
+}    
+    
+}    
+    
+    
+    
+.card{    
+    
+background:white;    
+    
+padding:35px 25px;    
+    
+border-radius:30px;    
+    
+box-shadow:    
+0 15px 35px rgba(200,150,150,0.15);    
+    
+    
+border:1px solid #f5d8d8;    
+    
+    
+}    
+    
+    
+    
+h1{    
+    
+font-family:'Patrick Hand',cursive;    
+    
+font-size:48px;    
+    
+color:#d47794;    
+    
+margin-bottom:20px;    
+    
+}    
+    
+    
+    
+p{    
+    
+font-size:19px;    
+    
+line-height:1.7;    
+    
+color:#666;    
+    
+}    
+    
+    
+    
+button{    
+    
+padding:14px 32px;    
+    
+margin:12px;    
+    
+border:none;    
+    
+border-radius:30px;    
+    
+background:#e89ab2;    
+    
+color:white;    
+    
+font-size:18px;    
+    
+cursor:pointer;    
+    
+transition:.3s;    
+    
+}    
+    
+    
+    
+button:hover{    
+    
+transform:scale(1.08);    
+    
+}    
+    
+    
+    
+.no{    
+    
+background:#eeeeee;    
+    
+color:#777;    
+    
+}  
+.loader{  
+  
+width:55px;  
+height:55px;  
+  
+border-radius:50%;  
+  
+border:6px solid #f7d6df;  
+border-top:6px solid #d47794;  
+  
+margin:25px auto;  
+  
+animation:spin 1s linear infinite;  
+  
+}  
+  
+  
+@keyframes spin{  
+  
+100%{  
+transform:rotate(360deg);  
+}  
+  
+}  
+  
+  
+  
+.monkey{  
+  
+font-size:75px;  
+  
+animation:bounce 1s infinite alternate;  
+  
+}  
+  
+  
+  
+@keyframes bounce{  
+  
+from{  
+transform:translateY(0);  
+}  
+  
+to{  
+transform:translateY(-18px);  
+}  
+  
+}  
+  
+  
+  
+.glow{  
+  
+font-size:75px;  
+  
+animation:heartGlow 1.5s infinite;  
+  
+}  
+  
+  
+  
+@keyframes heartGlow{  
+  
+50%{  
+  
+transform:scale(1.15);  
+  
+}  
+  
+}  
+  
+  
+  
+</style>  </head>  <body>  <div class="container">  <div class="scene active" id="screen1">  <div class="card">  <h1>Merhaba Lygo Babe 💕</h1>  <p>  
+A little surprise is waiting for you ✨  
+</p>  </div>  </div>  <div class="scene" id="screen2">  <div class="card">  <h1>💌</h1>  <p>  I have a little surprise for you... 💕
+<br><br>
+
+I made a little corner of the internet, just for you. 🤭💗
+
+<br><br>
+
+I hope this little surprise makes you smile today. ✨
+
+</p>  </div>  </div>  <div class="scene" id="screen3">  <div class="card">  <h1>Do you want to see it? 💗</h1>  <button onclick="yesClick()">  
+YES 💕  
+</button>  <button class="no" onclick="noClick()">  
+NO 🙈  
+</button>  </div>  </div>  <div class="scene" id="noScene">  <div class="card">  <h1>Are you sure? 👀</h1>  <p>  
+The YES button is feeling lonely... 🥺💕  
+</p>  <button onclick="back()">  
+Try Again ♡  
+</button>  </div>  </div>  
+<div class="scene" id="screen4">  <div class="card">  <h1>Just a little wait... ✨</h1>  <p>  
+I know you're curious. 🤭  
+</p>  <div class="loader"></div>  </div>  </div>  <div class="scene" id="screen5">  <div class="card">  <h1>✨</h1>  <p>  Among all the stars in this universe...
+
+<br><br>
+
+You are my favorite one. 💗
+
+</p>  </div>  </div>  <div class="scene" id="screen6">  <div class="card">  <div class="monkey">  
+</div>  <h1>  
+Officially my favorite little monkey. 🐒💕  
+</h1>  </div>  </div>  <div class="scene" id="final">  <div class="card">  <div class="glow">  
+💗  
+</div>  <h1>  
+From Lizu to Lygo ♡  
+</h1>  <p>  
+Thank you for being my favorite person. 🤍  
+</p>  </div>  </div>  </div>  <script>  
+  
+  
+function showScreen(id){  
+  
+document.querySelectorAll(".scene").forEach(function(scene){  
+  
+scene.classList.remove("active");  
+  
+});  
+  
+  
+document.getElementById(id).classList.add("active");  
+  
+}  
+  
+  
+  
+  
+setTimeout(function(){  
+  
+showScreen("screen2");  
+  
+},3000);  
+  
+  
+  
+  
+setTimeout(function(){  
+  
+showScreen("screen3");  
+  
+},6000);  
+  
+  
+  
+  
+  
+function noClick(){  
+  
+showScreen("noScene");  
+  
+}  
+  
+  
+  
+  
+  
+function back(){  
+  
+showScreen("screen3");  
+  
+}  
+  
+  
+  
+  
+  
+function yesClick(){  
+  
+  
+showScreen("screen4");  
+  
+  
+  
+setTimeout(function(){  
+  
+showScreen("screen5");  
+  
+},3000);  
+  
+  
+  
+setTimeout(function(){  
+  
+showScreen("screen6");  
+  
+},6000);  
+  
+  
+  
+setTimeout(function(){  
+  
+showScreen("final");  
+  
+},9000);  
+  
+  
+  
+}  
+  
+  
+  
+</script>  </body>  </html>
